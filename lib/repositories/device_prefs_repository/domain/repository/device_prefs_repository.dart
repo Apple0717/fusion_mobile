@@ -2,7 +2,7 @@ import 'package:fusion/utils/typedefs.dart';
 
 import '../entities/device_prefs.dart';
 
-abstract class UserRepository {
+abstract class DevicePrefsRepository {
   FutureEither<DevicePrefs> createDevicePrefs();
 
   FutureEither<DevicePrefs> readDevicePrefs();
